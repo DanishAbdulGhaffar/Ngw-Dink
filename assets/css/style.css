@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a:hover {
+    color: #a0cf12 !important;
+}
+
+body {
+    background-color: #151e20;
+    overflow-x: hidden !important;
+    /* ✅ hides unwanted horizontal scroll */
+}
+
+/* header */
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.open-section {
+    background-color: #151e20;
+}
+
+.started {
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color: #151e20;
+}
+
+.open-section ul {
+    font-size: 18px;
+    display: flex;
+    margin: auto;
+}
+
+.open-section ul li {
+    padding: 5px;
+    margin: 0px 14px;
+}
+
+.menu-bar {
+    color: #fff;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.navbar-brand i {
+    color: greenyellow;
+    font-size: 25px;
+    margin-top: 0px;
+}
+
+.nav-item .nav-link {
+    font-size: 17px;
+    margin: 10px;
+}
+
+/* footer */
+.footer-section .box {
+    list-style: none;
+}
+
+.box {
+    display: grid;
+    gap: 1rem;
+}
+
+footer .whole {
+    color: #fff;
+}
+
+footer .icon-social {
+    display: grid;
+    gap: .50rem;
+}
+
+footer a {
+    color: #ffffffc7;
+}
+
+.footer-section .box-1 a {
+    text-decoration: none;
+}
+
+footer .copy-right {
+    font-weight: 600;
+    color: #fff;
+}
+
+@media (max-width:576px) {
+    footer .footer-links {
+        /* text-align: center !important; */
+    }
+}
+
+/* message card */
+.message-card .card-color {
+    background-color: #151e20;
+    border: 1px solid white;
+    box-shadow: rgba(187, 186, 186, 0.4) 0px 2px 4px,
+        rgba(187, 186, 186, 0.3) 0px 7px 13px -3px,
+        rgba(179, 177, 177, 0.2) 0px -3px 0px inset;
+    border-radius: 8px;
+}
+
+/* card section */
+.see a,
+.arr {
+    text-align: end;
+    font-size: 18px;
+    color: #a0cf12;
+}
+
+.card-icon {
+    background-color: rgb(26, 25, 25);
+    width: 50px;
+    border-radius: 8px;
+    height: 50px;
+    text-align: center;
+    align-items: center;
+}
+
+.icon {
+    color: rgb(95, 93, 93);
+}
+
+.feactur-card {
+    background-color: #15151f;
+    border: 3px solid #464f2c;
+    border-radius: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.feactur-card2 {
+    background-color: #15151f;
+    border: 3px solid rgb(41, 40, 40);
+    border-radius: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    transition: all .5s ease;
+}
+
+.feactur-card2:hover {
+    border: 3px solid #464f2c;
+    cursor: pointer;
+    transform: translateY(-5px);
+}
+
+.card-text1 {
+    color: rgb(95, 93, 93);
+}
+
+.set-1 {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+/* build */
+.build .img-card {
+    background-color: rgb(95, 93, 93);
+    border: 2px solid gray;
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px,
+        rgba(0, 0, 0, 0.3) 0px 7px 13px -3px,
+        rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    width: 80%;
+}
+
+.line {
+    position: absolute;
+    top: 23%;
+    left: 47.5%;
+    margin-left: -1px;
+    height: 70%;
+    border-left: 2px solid #a0cf12;
+    opacity: 0.50;
+}
+
+@media (max-width:992px) {
+    .line {
+        display: none;
+    }
+}
+
+/* ✅ Prevent animation overflow scroll caused by AOS */
+[data-aos] {
+    overflow-x: hidden;
+    overflow-y: hidden;
+    will-change: transform, opacity;
+}
